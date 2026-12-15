@@ -1,4 +1,6 @@
-<h1 align="center">Does Vendor Image Processing Matter? Learning Echocardiography Display Appearance from Native Beamspace Data</h1>
+<h1 align="center">Does Vendor Image Processing Matter?</h1>
+
+<h3 align="center">Learning Echocardiography Display Appearance from Native Beamspace Data</h3>
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.00184"><img src="https://img.shields.io/badge/arXiv-Paper-B31B1B?logo=arxiv&logoColor=white" alt="arXiv paper"></a>
